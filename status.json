@@ -13,8 +13,8 @@
     "lat": 40.18652189759892,
     "lon": -74.06013028703497,
     "timezone": "America/New_York",
-    "ext_time": "2026/11/29 13:10:07 EST UTC-05:00",
-    "ext_localtime": "Sun Nov 29 01:10:07 PM EST 2026",
+    "ext_time": "2026/11/29 16:10:07 EST UTC-05:00",
+    "ext_localtime": "Sun Nov 29 04:10:07 PM EST 2026",
     "ext_tz": "EST"
   },
   "sensors": {
@@ -100,7 +100,7 @@
   "ext_weather": {
     "number": 1,
     "name": "This Afternoon",
-    "startTime": "2026-11-29T12:00:00-05:00",
+    "startTime": "2026-11-29T15:00:00-05:00",
     "endTime": "2026-11-29T18:00:00-05:00",
     "isDaytime": true,
     "temperature": 58,
@@ -110,11 +110,11 @@
       "unitCode": "wmoUnit:percent",
       "value": 1
     },
-    "windSpeed": "5 to 10 mph",
-    "windDirection": "SW",
+    "windSpeed": "10 mph",
+    "windDirection": "S",
     "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
     "shortForecast": "Partly Sunny",
-    "detailedForecast": "Partly sunny. High near 58, with temperatures falling to around 52 in the afternoon. Southwest wind 5 to 10 mph."
+    "detailedForecast": "Partly sunny. High near 58, with temperatures falling to around 52 in the afternoon. South wind around 10 mph."
   },
   "space_weather": [
     "Space Weather Message Code: ALTEF3\r\nSerial Number: 3779\r\nIssue Time: 2026 Nov 29 1338 UTC\r\n\r\nALERT: Electron 2MeV Integral Flux exceeded 1,000pfu \nThreshold Reached: 2026 Nov 29 1320 UTC\nStation: GOES-19\nComment: "
@@ -148,7 +148,7 @@
   ],
   "state": {
     "open": true,
-    "lastchange": 1795975807,
+    "lastchange": 1795986607,
     "message": " We are <b><i>Open</i></b> and will be here from 12 to 5PM, we will also be open tomorrow night, Monday from 7 - 10PM. Check us out on <a target=\"_blank\" title=\"Opens in a new tab\" rel=\"noreferrer\" href=\"https://www.facebook.com/groups/compdecon/\">Facebook</a>.",
     "preMessage": ".",
     "postMessage": ".",
