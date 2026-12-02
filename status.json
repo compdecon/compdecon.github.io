@@ -13,8 +13,8 @@
     "lat": 40.18652189759892,
     "lon": -74.06013028703497,
     "timezone": "America/New_York",
-    "ext_time": "2026/12/02 13:10:07 EST UTC-05:00",
-    "ext_localtime": "Wed Dec  2 01:10:07 PM EST 2026",
+    "ext_time": "2026/12/02 16:10:08 EST UTC-05:00",
+    "ext_localtime": "Wed Dec  2 04:10:08 PM EST 2026",
     "ext_tz": "EST"
   },
   "sensors": {
@@ -99,8 +99,8 @@
   },
   "ext_weather": {
     "number": 1,
-    "name": "Today",
-    "startTime": "2026-12-02T09:00:00-05:00",
+    "name": "This Afternoon",
+    "startTime": "2026-12-02T15:00:00-05:00",
     "endTime": "2026-12-02T18:00:00-05:00",
     "isDaytime": true,
     "temperature": 50,
@@ -114,7 +114,7 @@
     "windDirection": "",
     "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
     "shortForecast": "Sunny",
-    "detailedForecast": "Sunny, with a high near 50. West wind around 0 mph."
+    "detailedForecast": "Sunny, with a high near 50. South wind around 0 mph."
   },
   "space_weather": [
     "Space Weather Message Code: WATA20\r\nSerial Number: 1142\r\nIssue Time: 2026 Dec 02 1703 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nDec 03:  None (Below G1)   Dec 04:  G1 (Minor)   Dec 05:  G1 (Minor)   \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
@@ -149,7 +149,7 @@
   ],
   "state": {
     "open": true,
-    "lastchange": 1796235007,
+    "lastchange": 1796245808,
     "message": "We are <b><i>Open</i></b> and will be here from 12 to 5 PM today. Come on by for a visit or check us out on <a target=\"_blank\" title=\"Opens in a new tab\" rel=\"noreferrer\" href=\"https://www.facebook.com/groups/compdecon/\">Facebook</a>.",
     "preMessage": ".",
     "postMessage": ".",
