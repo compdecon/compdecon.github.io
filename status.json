@@ -13,8 +13,8 @@
     "lat": 40.18652189759892,
     "lon": -74.06013028703497,
     "timezone": "America/New_York",
-    "ext_time": "2026/12/05 18:10:07 EST UTC-05:00",
-    "ext_localtime": "Sat Dec  5 06:10:07 PM EST 2026",
+    "ext_time": "2026/12/05 19:10:07 EST UTC-05:00",
+    "ext_localtime": "Sat Dec  5 07:10:07 PM EST 2026",
     "ext_tz": "EST"
   },
   "sensors": {
@@ -93,28 +93,28 @@
       {
         "location": "Outside",
         "unit": "°F",
-        "value": 66
+        "value": 45
       }
     ]
   },
   "ext_weather": {
     "number": 1,
-    "name": "This Afternoon",
-    "startTime": "2026-12-05T15:00:00-05:00",
-    "endTime": "2026-12-05T18:00:00-05:00",
-    "isDaytime": true,
-    "temperature": 66,
+    "name": "Tonight",
+    "startTime": "2026-12-05T18:00:00-05:00",
+    "endTime": "2026-12-06T06:00:00-05:00",
+    "isDaytime": false,
+    "temperature": 45,
     "temperatureUnit": "F",
     "temperatureTrend": null,
     "probabilityOfPrecipitation": {
       "unitCode": "wmoUnit:percent",
-      "value": 1
+      "value": 2
     },
-    "windSpeed": "10 to 15 mph",
-    "windDirection": "W",
-    "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-    "shortForecast": "Partly Sunny",
-    "detailedForecast": "Partly sunny, with a high near 66. West wind 10 to 15 mph."
+    "windSpeed": "10 mph",
+    "windDirection": "N",
+    "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
+    "shortForecast": "Mostly Cloudy",
+    "detailedForecast": "Mostly cloudy, with a low around 45. North wind around 10 mph."
   },
   "space_weather": [
     "Space Weather Message Code: WARK04\r\nSerial Number: 5462\r\nIssue Time: 2026 Dec 05 2211 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 05 2210 UTC\nValid To: 2026 Dec 06 1200 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
@@ -148,7 +148,7 @@
   ],
   "state": {
     "open": false,
-    "lastchange": 1796512207,
+    "lastchange": 1796515807,
     "message": "Sorry we&#x27;re currently closed but we will be open tomorrow, Sunday from 12 - 5PM and next Monday from 7 - 10PM. Check us out on <a target=\"_blank\" title=\"Opens in a new tab\" rel=\"noreferrer\" href=\"https://www.facebook.com/groups/compdecon/\">Facebook</a>.",
     "preMessage": ".",
     "postMessage": ".",
