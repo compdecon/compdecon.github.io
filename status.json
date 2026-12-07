@@ -13,8 +13,8 @@
     "lat": 40.18652189759892,
     "lon": -74.06013028703497,
     "timezone": "America/New_York",
-    "ext_time": "2026/12/07 04:10:07 EST UTC-05:00",
-    "ext_localtime": "Mon Dec  7 04:10:07 AM EST 2026",
+    "ext_time": "2026/12/07 07:10:07 EST UTC-05:00",
+    "ext_localtime": "Mon Dec  7 07:10:07 AM EST 2026",
     "ext_tz": "EST"
   },
   "sensors": {
@@ -93,28 +93,28 @@
       {
         "location": "Outside",
         "unit": "°F",
-        "value": 53
+        "value": 68
       }
     ]
   },
   "ext_weather": {
     "number": 1,
-    "name": "Overnight",
-    "startTime": "2026-12-07T03:00:00-05:00",
-    "endTime": "2026-12-07T06:00:00-05:00",
-    "isDaytime": false,
-    "temperature": 53,
+    "name": "Today",
+    "startTime": "2026-12-07T06:00:00-05:00",
+    "endTime": "2026-12-07T18:00:00-05:00",
+    "isDaytime": true,
+    "temperature": 68,
     "temperatureUnit": "F",
     "temperatureTrend": null,
     "probabilityOfPrecipitation": {
       "unitCode": "wmoUnit:percent",
-      "value": 82
+      "value": 44
     },
-    "windSpeed": "20 mph",
-    "windDirection": "S",
-    "icon": "https://api.weather.gov/icons/land/night/rain,80?size=medium",
-    "shortForecast": "Rain",
-    "detailedForecast": "Rain. Cloudy. Low around 53, with temperatures rising to around 60 overnight. South wind around 20 mph, with gusts as high as 40 mph. Chance of precipitation is 80%. New rainfall amounts between a half and three quarters of an inch possible."
+    "windSpeed": "20 to 25 mph",
+    "windDirection": "W",
+    "icon": "https://api.weather.gov/icons/land/day/rain_showers,40/wind_sct?size=medium",
+    "shortForecast": "Chance Rain Showers then Mostly Sunny",
+    "detailedForecast": "A chance of rain showers before 10am. Mostly sunny. High near 68, with temperatures falling to around 49 in the afternoon. West wind 20 to 25 mph, with gusts as high as 50 mph. Chance of precipitation is 40%. New rainfall amounts between a half and three quarters of an inch possible."
   },
   "space_weather": [
     "Space Weather Message Code: ALTEF3\r\nSerial Number: 3785\r\nIssue Time: 2026 Dec 07 0512 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3784\nBegin Time: 2026 Dec 06 0705 UTC\n\nYesterday Maximum 2MeV Flux: 2622 pfu\nMax time: 2026 Dec 06 1745 UTC"
@@ -148,7 +148,7 @@
   ],
   "state": {
     "open": false,
-    "lastchange": 1796634607,
+    "lastchange": 1796645407,
     "message": " Sorry, we&#x27;re currently closed but we will be open tonight, Monday from 7 - 10PM, Wednesday from 12 - 5PM and next Sunday from 12 - 5PM. Check us out on <a target=\"_blank\" title=\"Opens in a new tab\" rel=\"noreferrer\" href=\"https://www.facebook.com/groups/compdecon/\">Facebook</a>.",
     "preMessage": ".",
     "postMessage": ".",
