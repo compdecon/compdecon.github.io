@@ -13,8 +13,8 @@
     "lat": 40.18652189759892,
     "lon": -74.06013028703497,
     "timezone": "America/New_York",
-    "ext_time": "2026/12/09 17:59:08 EST UTC-05:00",
-    "ext_localtime": "Wed Dec  9 05:59:08 PM EST 2026",
+    "ext_time": "2026/12/09 19:10:07 EST UTC-05:00",
+    "ext_localtime": "Wed Dec  9 07:10:07 PM EST 2026",
     "ext_tz": "EST"
   },
   "sensors": {
@@ -93,28 +93,28 @@
       {
         "location": "Outside",
         "unit": "°F",
-        "value": 51
+        "value": 36
       }
     ]
   },
   "ext_weather": {
     "number": 1,
-    "name": "This Afternoon",
-    "startTime": "2026-12-09T15:00:00-05:00",
-    "endTime": "2026-12-09T18:00:00-05:00",
-    "isDaytime": true,
-    "temperature": 51,
+    "name": "Tonight",
+    "startTime": "2026-12-09T18:00:00-05:00",
+    "endTime": "2026-12-10T06:00:00-05:00",
+    "isDaytime": false,
+    "temperature": 36,
     "temperatureUnit": "F",
     "temperatureTrend": null,
     "probabilityOfPrecipitation": {
       "unitCode": "wmoUnit:percent",
-      "value": 0
+      "value": 1
     },
-    "windSpeed": "5 mph",
-    "windDirection": "NW",
-    "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-    "shortForecast": "Sunny",
-    "detailedForecast": "Sunny, with a high near 51. Northwest wind around 5 mph."
+    "windSpeed": "0 mph",
+    "windDirection": "",
+    "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
+    "shortForecast": "Mostly Cloudy",
+    "detailedForecast": "Mostly cloudy, with a low around 36. North wind around 0 mph."
   },
   "space_weather": [
     "Space Weather Message Code: ALTEF3\r\nSerial Number: 3787\r\nIssue Time: 2026 Dec 09 0508 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3786\nBegin Time: 2026 Dec 06 0705 UTC\n\nYesterday Maximum 2MeV Flux: 4172 pfu\nMax time: 2026 Dec 08 1755 UTC"
@@ -148,7 +148,7 @@
   ],
   "state": {
     "open": false,
-    "lastchange": 1796857148,
+    "lastchange": 1796861407,
     "message": "Sorry we&#x27;re currently closed but we will be open next Wednesday from 12 - 5PM, Sunday from 12 - 5PM and Monday from 7 - 10PM. Check us out on <a target=\"_blank\" title=\"Opens in a new tab\" rel=\"noreferrer\" href=\"https://www.facebook.com/groups/compdecon/\">Facebook</a>.",
     "preMessage": ".",
     "postMessage": ".",
