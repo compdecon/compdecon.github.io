@@ -13,8 +13,8 @@
     "lat": 40.18652189759892,
     "lon": -74.06013028703497,
     "timezone": "America/New_York",
-    "ext_time": "2026/12/13 15:10:08 EST UTC-05:00",
-    "ext_localtime": "Sun Dec 13 03:10:08 PM EST 2026",
+    "ext_time": "2026/12/13 16:10:07 EST UTC-05:00",
+    "ext_localtime": "Sun Dec 13 04:10:07 PM EST 2026",
     "ext_tz": "EST"
   },
   "sensors": {
@@ -99,8 +99,8 @@
   },
   "ext_weather": {
     "number": 1,
-    "name": "This Afternoon",
-    "startTime": "2026-12-13T12:00:00-05:00",
+    "name": "Today",
+    "startTime": "2026-12-13T10:00:00-05:00",
     "endTime": "2026-12-13T18:00:00-05:00",
     "isDaytime": true,
     "temperature": 56,
@@ -148,7 +148,7 @@
   ],
   "state": {
     "open": true,
-    "lastchange": 1797192608,
+    "lastchange": 1797196207,
     "message": " We are <b><i>Open</i></b> and will be here from 12 to 5PM, we will also be open tomorrow night, Monday from 7 - 10PM. Check us out on <a target=\"_blank\" title=\"Opens in a new tab\" rel=\"noreferrer\" href=\"https://www.facebook.com/groups/compdecon/\">Facebook</a>.",
     "preMessage": ".",
     "postMessage": ".",
