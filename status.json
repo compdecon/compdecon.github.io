@@ -13,8 +13,8 @@
     "lat": 40.18652189759892,
     "lon": -74.06013028703497,
     "timezone": "America/New_York",
-    "ext_time": "2026/12/29 03:10:08 EST UTC-05:00",
-    "ext_localtime": "Tue Dec 29 03:10:08 AM EST 2026",
+    "ext_time": "2026/12/29 04:10:08 EST UTC-05:00",
+    "ext_localtime": "Tue Dec 29 04:10:08 AM EST 2026",
     "ext_tz": "EST"
   },
   "sensors": {
@@ -93,28 +93,28 @@
       {
         "location": "Outside",
         "unit": "°F",
-        "value": 48
+        "value": 37
       }
     ]
   },
   "ext_weather": {
-    "number": 2,
-    "name": "Tuesday",
-    "startTime": "2026-12-29T06:00:00-05:00",
-    "endTime": "2026-12-29T18:00:00-05:00",
-    "isDaytime": true,
-    "temperature": 48,
+    "number": 1,
+    "name": "Overnight",
+    "startTime": "2026-12-29T03:00:00-05:00",
+    "endTime": "2026-12-29T06:00:00-05:00",
+    "isDaytime": false,
+    "temperature": 37,
     "temperatureUnit": "F",
     "temperatureTrend": null,
     "probabilityOfPrecipitation": {
       "unitCode": "wmoUnit:percent",
-      "value": 5
+      "value": 7
     },
-    "windSpeed": "5 to 10 mph",
+    "windSpeed": "15 mph",
     "windDirection": "W",
-    "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-    "shortForecast": "Mostly Sunny",
-    "detailedForecast": "Mostly sunny, with a high near 48. West wind 5 to 10 mph, with gusts as high as 25 mph. New rainfall amounts less than a tenth of an inch possible."
+    "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
+    "shortForecast": "Mostly Cloudy",
+    "detailedForecast": "Mostly cloudy, with a low around 37. West wind around 15 mph, with gusts as high as 30 mph. New rainfall amounts less than a tenth of an inch possible."
   },
   "space_weather": [
     "Space Weather Message Code: WARK05\r\nSerial Number: 2282\r\nIssue Time: 2026 Dec 29 0650 UTC\r\n\r\nWARNING: Geomagnetic K-index of 5 expected \nValid From: 2026 Dec 29 0650 UTC\nValid To: 2026 Dec 29 1500 UTC\nWarning Conditions: Persistence\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
@@ -150,7 +150,7 @@
   ],
   "state": {
     "open": false,
-    "lastchange": 1798531808,
+    "lastchange": 1798535408,
     "message": "Sorry we&#x27;re currently closed but we will be open tomorrow, Wednesday from 12 - 5PM, Sunday from 12 - 5PM and next Monday from 7 - 10PM. Check us out on <a target=\"_blank\" title=\"Opens in a new tab\" rel=\"noreferrer\" href=\"https://www.facebook.com/groups/compdecon/\">Facebook</a>.",
     "preMessage": ".",
     "postMessage": ".",
