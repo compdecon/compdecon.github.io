@@ -13,8 +13,8 @@
     "lat": 40.18652189759892,
     "lon": -74.06013028703497,
     "timezone": "America/New_York",
-    "ext_time": "2027/01/01 18:10:08 EST UTC-05:00",
-    "ext_localtime": "Fri Jan  1 06:10:08 PM EST 2027",
+    "ext_time": "2027/01/01 19:10:07 EST UTC-05:00",
+    "ext_localtime": "Fri Jan  1 07:10:07 PM EST 2027",
     "ext_tz": "EST"
   },
   "sensors": {
@@ -93,28 +93,28 @@
       {
         "location": "Outside",
         "unit": "°F",
-        "value": 45
+        "value": 33
       }
     ]
   },
   "ext_weather": {
     "number": 1,
-    "name": "New Year's Day",
-    "startTime": "2027-01-01T15:00:00-05:00",
-    "endTime": "2027-01-01T18:00:00-05:00",
-    "isDaytime": true,
-    "temperature": 45,
+    "name": "Tonight",
+    "startTime": "2027-01-01T18:00:00-05:00",
+    "endTime": "2027-01-02T06:00:00-05:00",
+    "isDaytime": false,
+    "temperature": 33,
     "temperatureUnit": "F",
     "temperatureTrend": null,
     "probabilityOfPrecipitation": {
       "unitCode": "wmoUnit:percent",
-      "value": 0
+      "value": 31
     },
-    "windSpeed": "0 mph",
-    "windDirection": "",
-    "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
-    "shortForecast": "Sunny",
-    "detailedForecast": "Sunny, with a high near 45. East wind around 0 mph."
+    "windSpeed": "0 to 5 mph",
+    "windDirection": "W",
+    "icon": "https://api.weather.gov/icons/land/night/sct/snow,30?size=medium",
+    "shortForecast": "Partly Cloudy then Chance Light Snow",
+    "detailedForecast": "A chance of snow after 5am. Partly cloudy, with a low around 33. West wind 0 to 5 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
   },
   "space_weather": [
     "Space Weather Message Code: ALTK04\r\nSerial Number: 2707\r\nIssue Time: 2027 Jan 01 2103 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2027 Jan 01 2058 UTC\nSynoptic Period: 1800-2100\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
@@ -150,7 +150,7 @@
   ],
   "state": {
     "open": false,
-    "lastchange": 1798845008,
+    "lastchange": 1798848607,
     "message": "Sorry we&#x27;re currently closed but we will be open next Sunday from 12 - 5PM, Monday from 7 - 10PM and Wednesday from 12 - 5PM,. Check us out on <a target=\"_blank\" title=\"Opens in a new tab\" rel=\"noreferrer\" href=\"https://www.facebook.com/groups/compdecon/\">Facebook</a>.",
     "preMessage": ".",
     "postMessage": ".",
